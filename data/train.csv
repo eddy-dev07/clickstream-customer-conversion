@@ -1,0 +1,301 @@
+YEAR,MONTH,DAY,ORDER,COUNTRY,SESSION_ID,PAGE1,PAGE2,COLOUR,LOCATION,MODEL_PHOTOGRAPHY,PRICE,PRICE2,PAGE,Converted,Revenue
+2008,7,5,5,USA,830399,skirts,22,blue,top_left,en face,32.41,0,4,0,17.73
+2008,8,24,7,Netherlands,999885,sale,203,white,top_mid,en face,74.62,0,4,1,257.12
+2008,6,17,5,Germany,708746,skirts,27,white,bottom_mid,profile,11.31,0,4,1,35.06
+2008,8,14,3,United Kingdom,112175,skirts,195,pink,top_mid,en face,44.54,0,1,0,91.79
+2008,8,21,7,Germany,416915,sale,81,black,bottom_left,profile,111.7,1,1,1,237.25
+2008,5,3,2,India,599876,skirts,126,red,bottom_left,profile,148.85,1,3,1,289.37
+2008,6,28,9,Germany,745588,skirts,184,black,bottom_left,en face,23.88,0,4,0,26.41
+2008,6,1,1,India,711213,trousers,92,brown,bottom_right,en face,66.21,0,5,1,62.71
+2008,6,20,6,Germany,868734,trousers,21,white,bottom_right,en face,122.01,1,2,0,116.7
+2008,8,21,7,India,166358,sale,47,beige,top_left,en face,38.56,0,3,0,38.3
+2008,7,23,8,USA,510543,trousers,208,beige,bottom_left,profile,87.71,1,1,0,128.77
+2008,6,1,9,Netherlands,147057,trousers,101,red,bottom_mid,profile,112.63,1,3,0,224.68
+2008,8,3,2,Netherlands,368294,skirts,187,brown,top_mid,profile,96.24,1,3,0,139.32
+2008,5,18,2,France,890857,blouses,84,pink,top_right,en face,36.32,0,3,0,22.36
+2008,7,25,5,Netherlands,354726,trousers,6,blue,bottom_mid,en face,59.75,0,3,0,144.33
+2008,5,10,5,United Kingdom,378176,blouses,147,brown,bottom_right,en face,119.73,1,2,0,285.61
+2008,7,22,6,Germany,626486,trousers,185,beige,bottom_right,profile,87.59,1,4,0,181.34
+2008,8,26,3,France,808754,trousers,197,beige,bottom_mid,en face,10.73,0,5,0,26.64
+2008,4,3,8,United Kingdom,267292,sale,131,pink,bottom_right,profile,116.54,1,3,1,277.77
+2008,7,8,1,United Kingdom,244931,sale,1,white,bottom_left,en face,14.94,0,3,0,36.24
+2008,5,14,6,India,543676,sale,58,brown,top_left,profile,114.4,1,3,1,111.75
+2008,8,24,4,Netherlands,262491,blouses,124,brown,top_mid,profile,38.35,0,4,0,47.22
+2008,7,18,1,USA,481009,skirts,166,beige,top_left,en face,144.13,1,1,0,137.03
+2008,4,15,7,USA,501921,trousers,15,blue,top_mid,en face,61.51,0,1,0,54.85
+2008,4,22,9,France,360910,trousers,162,red,top_mid,profile,55.77,0,2,0,43.59
+2008,6,23,4,USA,123236,trousers,189,green,top_left,profile,30.84,0,1,0,53.81
+2008,6,2,4,Germany,187955,blouses,163,red,bottom_mid,en face,52.78,0,3,0,108.87
+2008,5,27,6,USA,840874,sale,64,brown,top_mid,en face,132.73,1,3,1,329.82
+2008,7,10,3,France,727433,skirts,25,red,top_left,profile,149.49,1,3,1,178.03
+2008,7,2,6,USA,770718,blouses,24,beige,top_mid,en face,61.56,0,2,1,195.97
+2008,6,26,7,Germany,330785,sale,12,beige,top_right,profile,72.81,0,3,1,193.52
+2008,7,17,3,India,194914,blouses,18,pink,bottom_mid,profile,111.09,1,1,1,212.68
+2008,7,8,7,France,989302,skirts,15,brown,bottom_left,en face,134.07,1,4,0,247.8
+2008,4,1,3,India,307990,sale,208,pink,top_mid,en face,93.03,1,4,0,94.87
+2008,6,9,2,India,478387,blouses,27,brown,top_right,en face,64.81,0,5,0,77.15
+2008,8,11,4,India,638884,skirts,72,green,bottom_left,en face,67.77,0,1,0,158.24
+2008,6,22,8,United Kingdom,756639,trousers,60,green,bottom_left,en face,107.39,1,3,1,174.13
+2008,8,16,9,Netherlands,294269,skirts,174,white,top_mid,profile,10.45,0,4,0,15.05
+2008,4,7,7,United Kingdom,997928,trousers,217,brown,top_left,profile,96.74,1,1,0,220.59
+2008,5,10,1,Netherlands,492417,blouses,145,blue,top_mid,en face,59.77,0,4,0,114.49
+2008,7,23,3,India,238155,sale,93,red,top_right,en face,121.19,1,3,1,113.51
+2008,4,26,9,France,220674,sale,53,brown,bottom_left,en face,23.02,0,4,0,18.29
+2008,7,3,1,Netherlands,881817,blouses,8,black,top_mid,profile,92.35,1,5,0,47.62
+2008,5,18,9,Germany,864757,sale,79,white,top_left,en face,77.34,0,5,0,136.26
+2008,5,25,8,Germany,356713,sale,27,black,top_mid,en face,99.93,1,4,0,139.44
+2008,4,24,1,USA,541501,trousers,174,beige,bottom_mid,profile,19.08,0,1,0,14.66
+2008,5,13,6,Netherlands,643351,blouses,50,green,top_left,profile,91.2,1,1,1,330.49
+2008,8,28,5,France,167642,skirts,199,red,top_right,en face,88.61,1,1,0,138.17
+2008,5,26,6,United Kingdom,190093,trousers,131,brown,bottom_left,en face,88.49,1,4,1,130.58
+2008,7,7,5,India,607606,blouses,93,black,top_mid,en face,94.49,1,1,0,141.85
+2008,7,25,6,USA,317215,trousers,192,red,top_left,profile,104.71,1,3,0,194.68
+2008,7,4,5,Germany,807280,skirts,172,beige,bottom_mid,en face,122.7,1,5,1,120.09
+2008,7,13,5,United Kingdom,783889,skirts,181,green,top_left,en face,47.77,0,3,0,50.13
+2008,8,20,4,United Kingdom,135954,blouses,24,blue,bottom_right,en face,125.51,1,1,0,265.32
+2008,6,1,3,India,127856,skirts,60,white,bottom_mid,profile,79.76,0,3,0,113.21
+2008,4,8,3,Netherlands,626861,trousers,122,red,top_right,profile,20.79,0,1,0,33.12
+2008,7,14,4,Germany,659655,skirts,131,red,bottom_left,en face,18.2,0,4,0,24.85
+2008,5,16,9,France,595553,trousers,148,blue,top_right,en face,56.79,0,3,1,50.07
+2008,7,14,2,United Kingdom,862092,trousers,46,red,top_mid,profile,119.89,1,4,0,99.69
+2008,5,12,9,India,986040,skirts,15,beige,top_left,profile,109.08,1,4,1,227.61
+2008,5,19,1,France,422918,blouses,153,beige,bottom_right,profile,120.41,1,2,0,110.58
+2008,7,23,1,Netherlands,123752,sale,206,blue,bottom_mid,profile,82.42,1,1,1,74.17
+2008,8,15,5,Germany,941461,skirts,199,white,bottom_mid,profile,71.63,0,5,0,156.68
+2008,5,28,6,Netherlands,248757,trousers,17,brown,top_left,profile,30.64,0,1,0,75.45
+2008,5,2,6,United Kingdom,413837,trousers,126,black,bottom_right,profile,55.95,0,5,1,175.09
+2008,7,2,3,France,216739,skirts,84,brown,top_left,profile,70.76,0,1,0,156.21
+2008,5,23,7,France,942393,blouses,9,red,top_mid,profile,22.4,0,4,0,22.04
+2008,5,22,9,France,338009,blouses,166,black,top_right,en face,40.89,0,3,0,99.01
+2008,7,19,8,United Kingdom,880316,trousers,176,pink,bottom_mid,en face,93.75,1,3,0,83.8
+2008,7,25,6,United Kingdom,307980,trousers,188,blue,top_mid,en face,112.99,1,2,0,271.5
+2008,4,26,8,Netherlands,356609,blouses,63,blue,top_right,profile,149.77,1,5,1,559.31
+2008,8,22,5,USA,488822,sale,214,white,top_mid,en face,140.64,1,5,1,405.77
+2008,8,26,8,Netherlands,436676,skirts,117,black,bottom_right,profile,99.96,1,5,1,369.2
+2008,5,26,4,Germany,444138,trousers,130,beige,bottom_mid,profile,68.97,0,4,0,113.05
+2008,8,22,8,India,418277,trousers,88,black,top_left,en face,99.06,1,5,0,100.95
+2008,5,17,2,France,618271,blouses,72,red,top_left,profile,119.99,1,3,0,164.87
+2008,4,20,5,USA,423412,skirts,139,beige,top_right,en face,26.57,0,4,0,44.83
+2008,7,10,9,India,585417,blouses,64,green,bottom_left,en face,67.39,0,1,0,43.54
+2008,7,6,4,USA,531459,skirts,205,green,bottom_right,en face,127.57,1,5,0,222.57
+2008,7,15,6,Netherlands,288456,skirts,209,pink,top_right,profile,63.74,0,5,0,156.95
+2008,8,22,1,United Kingdom,655941,skirts,72,green,bottom_left,en face,90.06,1,1,0,79.27
+2008,4,11,9,France,257729,trousers,21,blue,top_mid,profile,92.29,1,5,0,192.44
+2008,8,28,1,Netherlands,328504,sale,18,black,bottom_right,en face,35.83,0,1,0,82.98
+2008,8,5,5,India,746117,blouses,64,green,top_mid,en face,60.71,0,4,0,144.94
+2008,4,1,4,India,752665,sale,82,brown,bottom_mid,en face,56.83,0,3,0,137.54
+2008,4,8,3,India,625910,blouses,110,white,bottom_right,profile,13.67,0,1,0,21.09
+2008,4,21,6,India,673044,skirts,95,brown,bottom_left,profile,13.39,0,2,0,32.87
+2008,4,28,2,India,140809,trousers,166,green,bottom_mid,profile,126.44,1,1,0,254.73
+2008,7,12,3,USA,641013,sale,32,pink,top_left,en face,48.23,0,5,0,39.71
+2008,6,12,5,Netherlands,816756,trousers,11,white,bottom_left,en face,82.53,1,4,0,119.98
+2008,6,5,9,France,151226,blouses,45,red,top_right,profile,51.82,0,4,0,100.36
+2008,4,7,2,United Kingdom,599512,trousers,217,brown,top_left,profile,141.7,1,1,1,211.42
+2008,6,4,8,United Kingdom,705470,trousers,33,pink,top_left,profile,46.3,0,3,0,82.47
+2008,6,6,2,Netherlands,575781,sale,102,black,top_right,profile,70.15,0,2,0,128.6
+2008,4,13,5,Netherlands,129402,skirts,169,black,bottom_right,profile,132.18,1,4,0,109.1
+2008,6,20,7,United Kingdom,104263,trousers,136,brown,top_left,profile,127.87,1,5,0,208.45
+2008,8,15,8,United Kingdom,851883,skirts,11,green,bottom_left,en face,36.05,0,5,0,73.66
+2008,5,3,1,USA,277900,blouses,214,pink,bottom_mid,profile,122.37,1,3,1,274.93
+2008,5,23,6,Germany,672212,trousers,179,black,top_left,en face,74.15,0,4,0,38.87
+2008,4,8,1,France,436326,sale,88,red,bottom_left,en face,77.62,0,1,0,40.21
+2008,7,20,2,India,324137,blouses,41,beige,top_mid,profile,28.69,0,5,0,34.83
+2008,4,16,1,Germany,552268,blouses,145,green,bottom_left,profile,21.28,0,3,0,50.06
+2008,7,13,5,Netherlands,397881,sale,76,pink,bottom_mid,en face,111.91,1,4,1,160.71
+2008,5,18,9,United Kingdom,463476,trousers,121,red,bottom_left,profile,79.5,0,4,0,140.61
+2008,4,28,6,Germany,451707,trousers,46,pink,top_right,profile,71.16,0,4,0,67.19
+2008,8,10,1,France,784733,blouses,160,white,bottom_mid,en face,112.13,1,4,0,128.2
+2008,6,19,1,Netherlands,610585,trousers,207,red,bottom_right,en face,117.17,1,4,1,385.97
+2008,7,17,2,India,791757,skirts,80,green,top_mid,en face,32.25,0,5,0,63.14
+2008,6,24,9,India,490719,sale,54,white,top_right,profile,95.43,1,3,0,65.92
+2008,6,19,3,France,579361,skirts,86,green,bottom_right,en face,28.95,0,4,1,58.95
+2008,4,28,1,France,201371,trousers,92,black,bottom_left,profile,115.19,1,2,0,64.32
+2008,6,26,5,United Kingdom,662997,blouses,148,beige,bottom_mid,en face,101.97,1,2,0,149.06
+2008,8,23,7,India,292192,sale,161,green,top_mid,en face,143.93,1,3,0,262.65
+2008,6,26,6,Netherlands,250322,trousers,202,green,top_right,en face,19.65,0,1,0,14.48
+2008,4,5,1,Germany,121172,trousers,168,black,bottom_right,profile,17.99,0,1,1,29.08
+2008,8,26,5,Netherlands,635843,blouses,160,blue,bottom_right,profile,49.51,0,1,0,64.15
+2008,5,21,5,USA,677564,blouses,97,black,top_mid,en face,46.64,0,2,0,109.09
+2008,6,23,6,USA,681780,skirts,2,white,bottom_left,en face,44.58,0,1,0,110.85
+2008,4,9,3,France,808362,sale,33,black,top_mid,en face,136.88,1,5,1,121.1
+2008,5,12,5,United Kingdom,613319,sale,205,black,bottom_right,profile,44.94,0,4,0,90.87
+2008,5,21,7,USA,880298,blouses,158,beige,top_left,en face,48.07,0,2,0,59.77
+2008,7,1,5,India,976031,skirts,161,black,top_right,profile,116.32,1,3,0,149.46
+2008,8,26,5,Netherlands,322320,sale,77,pink,top_mid,en face,72.96,0,3,0,146.54
+2008,6,26,5,Netherlands,517978,blouses,116,green,bottom_right,en face,118.74,1,4,0,277.48
+2008,4,1,3,France,111046,trousers,154,pink,bottom_left,en face,19.15,0,2,0,46.0
+2008,7,15,1,Germany,328071,sale,150,beige,bottom_right,en face,78.26,0,1,1,194.19
+2008,8,2,5,France,478165,skirts,103,brown,bottom_left,en face,14.71,0,1,0,17.86
+2008,7,22,9,Germany,808662,skirts,194,blue,top_mid,en face,18.77,0,5,1,58.42
+2008,8,16,1,France,516366,skirts,166,pink,bottom_left,profile,136.9,1,5,1,205.76
+2008,8,25,3,France,366997,trousers,103,beige,bottom_mid,en face,29.49,0,1,0,48.01
+2008,6,8,4,France,745188,sale,90,white,bottom_mid,profile,84.54,1,3,1,154.35
+2008,8,13,1,Germany,582615,sale,174,brown,bottom_mid,en face,67.55,0,3,1,183.73
+2008,7,21,1,Germany,515008,trousers,122,beige,top_left,en face,58.63,0,5,1,86.26
+2008,8,1,8,France,683417,sale,143,beige,top_mid,profile,135.98,1,4,0,120.1
+2008,6,16,2,USA,861379,trousers,106,blue,bottom_right,en face,13.06,0,1,0,30.51
+2008,6,7,8,United Kingdom,305550,trousers,119,green,bottom_right,profile,102.93,1,5,1,108.63
+2008,7,5,7,United Kingdom,344883,trousers,172,pink,top_left,profile,144.88,1,5,0,219.05
+2008,5,22,2,United Kingdom,738418,skirts,49,white,bottom_left,en face,88.42,1,1,0,83.27
+2008,5,23,6,Germany,560514,sale,104,red,top_left,profile,141.16,1,1,1,122.36
+2008,8,3,6,Germany,771210,trousers,203,pink,bottom_left,profile,17.32,0,3,1,14.86
+2008,4,12,3,USA,221789,sale,61,red,bottom_left,en face,68.63,0,4,0,58.37
+2008,8,26,2,United Kingdom,779418,skirts,195,beige,top_right,profile,46.42,0,4,0,103.68
+2008,7,16,1,United Kingdom,800780,trousers,123,black,bottom_right,en face,112.31,1,1,0,119.61
+2008,7,19,6,France,663178,blouses,134,white,bottom_mid,en face,147.38,1,2,1,530.77
+2008,7,5,5,Germany,166017,skirts,9,brown,bottom_left,en face,45.91,0,5,1,114.54
+2008,7,22,9,United Kingdom,278376,blouses,6,black,top_right,en face,101.58,1,5,0,139.49
+2008,7,25,1,Netherlands,788281,sale,73,black,bottom_right,profile,37.73,0,1,1,93.96
+2008,6,14,7,USA,599137,sale,103,pink,bottom_mid,en face,89.15,1,2,1,205.05
+2008,5,28,5,Netherlands,756884,skirts,160,white,bottom_left,en face,74.95,0,3,0,151.22
+2008,7,5,5,Netherlands,724712,sale,41,green,bottom_left,profile,146.08,1,1,0,155.57
+2008,4,15,2,USA,901480,blouses,114,beige,top_left,en face,95.19,1,1,0,114.81
+2008,4,17,3,Netherlands,793264,trousers,204,beige,top_left,en face,58.93,0,5,0,134.84
+2008,4,14,7,United Kingdom,941344,trousers,8,beige,bottom_right,profile,25.97,0,1,0,62.14
+2008,4,20,6,Germany,658296,trousers,72,beige,bottom_mid,profile,31.17,0,1,0,71.23
+2008,6,5,2,USA,493276,skirts,178,pink,bottom_left,profile,41.54,0,1,0,55.62
+2008,4,12,6,France,830026,sale,92,red,bottom_right,profile,45.14,0,5,1,139.53
+2008,7,16,2,Netherlands,707847,blouses,62,beige,bottom_right,profile,129.09,1,3,0,187.53
+2008,8,26,2,USA,155337,sale,84,red,top_mid,profile,88.57,1,3,0,132.42
+2008,4,26,2,India,997048,sale,62,red,top_left,profile,83.27,1,1,0,75.72
+2008,6,16,3,India,375494,sale,111,green,bottom_mid,en face,26.07,0,5,0,43.86
+2008,6,21,2,Germany,124354,trousers,127,beige,bottom_left,profile,130.42,1,3,0,113.76
+2008,4,7,4,United Kingdom,145186,blouses,7,blue,bottom_right,profile,111.19,1,3,1,193.99
+2008,8,4,9,Germany,652433,blouses,203,brown,bottom_left,profile,19.47,0,3,0,43.03
+2008,4,1,6,Germany,527236,sale,84,black,top_mid,en face,109.1,1,5,0,99.73
+2008,6,5,1,Germany,710411,trousers,208,red,bottom_mid,en face,86.1,1,5,0,55.3
+2008,5,23,8,Germany,599883,trousers,132,white,bottom_right,profile,21.44,0,1,0,13.68
+2008,7,26,7,France,830546,blouses,134,white,bottom_left,profile,74.16,0,4,0,176.62
+2008,6,10,3,France,840829,trousers,58,brown,top_left,profile,77.86,0,3,1,176.8
+2008,4,22,1,USA,644869,trousers,22,white,top_mid,en face,33.21,0,4,0,43.8
+2008,7,5,5,India,713217,trousers,154,blue,bottom_mid,en face,142.4,1,5,1,453.21
+2008,4,4,4,Germany,385195,skirts,127,white,top_mid,profile,129.0,1,5,0,280.14
+2008,4,2,8,USA,675762,sale,3,black,top_left,en face,103.66,1,5,0,120.7
+2008,5,20,1,India,716036,blouses,127,black,bottom_mid,profile,74.72,0,4,0,141.01
+2008,7,10,1,Netherlands,225995,blouses,41,red,top_mid,en face,67.65,0,5,0,138.16
+2008,7,26,4,United Kingdom,345690,skirts,188,beige,top_right,en face,101.14,1,1,0,182.99
+2008,5,19,8,France,431770,sale,106,green,top_left,profile,86.36,1,5,1,104.05
+2008,6,26,5,Netherlands,893392,blouses,14,blue,top_left,profile,18.72,0,2,0,42.15
+2008,4,1,2,India,528988,trousers,203,red,top_left,profile,81.75,1,4,1,193.53
+2008,8,24,6,Netherlands,280553,blouses,210,blue,top_right,profile,122.9,1,2,0,130.88
+2008,4,5,5,United Kingdom,660696,trousers,12,beige,top_right,en face,74.29,0,5,0,100.33
+2008,4,13,2,India,980438,skirts,87,pink,bottom_left,en face,17.27,0,1,1,14.9
+2008,6,4,3,Netherlands,359568,trousers,12,white,bottom_right,en face,120.08,1,3,0,90.75
+2008,4,16,9,France,419278,blouses,141,white,top_mid,profile,38.19,0,5,1,116.35
+2008,5,24,7,France,251563,blouses,25,green,bottom_left,en face,46.21,0,1,0,23.11
+2008,5,16,7,USA,756701,blouses,45,beige,top_mid,profile,33.06,0,4,0,44.07
+2008,7,23,6,Netherlands,799983,skirts,122,red,bottom_right,en face,56.23,0,2,1,130.31
+2008,8,2,8,Germany,714615,skirts,147,green,top_right,profile,115.95,1,2,0,70.64
+2008,4,17,4,Netherlands,493554,sale,55,beige,bottom_right,profile,82.71,1,2,1,303.48
+2008,4,28,8,India,302503,blouses,100,brown,top_right,en face,38.68,0,4,0,36.83
+2008,6,27,4,India,243326,trousers,173,black,bottom_right,profile,132.9,1,1,0,147.31
+2008,5,20,8,Netherlands,807220,skirts,136,green,bottom_left,profile,133.14,1,4,1,221.26
+2008,8,24,9,United Kingdom,111344,blouses,119,green,bottom_mid,en face,131.88,1,2,0,126.71
+2008,7,12,3,France,494966,blouses,53,red,bottom_left,profile,43.43,0,5,1,32.76
+2008,5,18,3,India,692245,skirts,183,blue,top_mid,profile,73.17,0,3,1,214.98
+2008,7,3,2,France,205423,sale,32,brown,bottom_left,profile,147.9,1,4,0,359.94
+2008,6,28,3,India,420197,skirts,51,red,top_left,en face,118.08,1,4,1,168.01
+2008,6,1,3,USA,564071,skirts,44,beige,top_mid,en face,13.8,0,1,1,37.8
+2008,4,1,5,Germany,771256,trousers,82,beige,bottom_right,profile,19.13,0,1,0,37.95
+2008,8,19,5,India,286833,trousers,198,beige,top_mid,en face,74.95,0,4,1,246.98
+2008,7,11,2,France,817912,sale,146,pink,bottom_mid,profile,137.29,1,2,0,184.69
+2008,5,5,6,USA,875435,blouses,211,beige,top_right,profile,85.42,1,3,0,94.46
+2008,6,12,5,India,177454,skirts,150,blue,bottom_right,profile,79.69,0,1,0,91.69
+2008,4,3,6,United Kingdom,357594,sale,37,brown,top_mid,profile,24.77,0,2,0,47.69
+2008,4,1,1,Germany,611897,trousers,96,white,bottom_right,profile,101.95,1,5,0,217.52
+2008,7,1,5,India,452744,skirts,56,black,bottom_right,en face,125.09,1,1,0,107.98
+2008,6,8,9,USA,616142,blouses,105,blue,bottom_right,profile,63.26,0,2,0,78.56
+2008,8,10,2,United Kingdom,137641,trousers,59,blue,top_right,en face,118.59,1,2,0,273.22
+2008,6,11,1,Netherlands,653999,trousers,131,pink,bottom_left,en face,145.03,1,3,1,459.76
+2008,7,12,9,USA,956774,trousers,156,white,bottom_right,profile,38.53,0,3,0,95.16
+2008,7,13,9,USA,469040,sale,202,white,top_left,profile,83.27,1,5,0,167.25
+2008,6,12,9,United Kingdom,767542,blouses,35,black,bottom_mid,en face,50.2,0,2,0,64.58
+2008,7,14,6,USA,712121,skirts,189,black,top_right,en face,121.0,1,2,0,203.43
+2008,6,2,8,United Kingdom,418420,sale,93,white,top_mid,en face,90.86,1,3,0,165.55
+2008,5,19,1,India,381685,sale,182,beige,top_right,profile,98.84,1,1,1,97.39
+2008,6,18,4,United Kingdom,980889,sale,191,blue,top_mid,en face,121.71,1,1,1,290.09
+2008,6,3,1,United Kingdom,575526,trousers,207,red,top_right,profile,65.44,0,4,0,125.56
+2008,7,23,8,Germany,144813,blouses,97,black,top_mid,profile,138.11,1,3,0,115.27
+2008,7,17,1,United Kingdom,792558,sale,135,pink,bottom_right,profile,84.62,1,4,0,174.42
+2008,4,26,3,United Kingdom,764180,skirts,76,pink,bottom_left,en face,32.11,0,3,0,53.54
+2008,4,8,4,Netherlands,386214,blouses,49,black,top_mid,profile,107.43,1,5,0,258.31
+2008,5,26,8,India,442703,skirts,94,white,top_mid,profile,121.06,1,2,0,70.8
+2008,4,10,6,Germany,304615,blouses,213,brown,top_left,profile,54.35,0,5,0,56.02
+2008,6,26,7,Netherlands,576657,skirts,159,red,top_mid,profile,130.01,1,3,1,332.13
+2008,7,2,8,France,666074,trousers,186,red,top_left,profile,136.86,1,2,0,149.6
+2008,4,19,2,India,850294,sale,189,black,bottom_mid,en face,48.77,0,1,0,94.07
+2008,4,9,8,India,855164,skirts,24,beige,bottom_right,profile,147.69,1,1,1,447.06
+2008,5,7,3,France,499953,blouses,148,brown,top_left,profile,29.7,0,4,0,20.94
+2008,5,4,7,United Kingdom,922494,sale,37,red,bottom_left,en face,38.28,0,3,0,58.48
+2008,6,26,3,Netherlands,938003,sale,4,black,bottom_right,profile,35.79,0,3,0,54.32
+2008,7,21,7,USA,387654,blouses,108,pink,top_left,en face,135.16,1,1,1,251.11
+2008,5,18,2,Germany,381570,skirts,126,red,bottom_right,profile,101.6,1,5,0,240.37
+2008,4,13,6,USA,137265,trousers,20,green,bottom_right,en face,31.29,0,2,0,67.43
+2008,7,11,3,France,349321,trousers,188,brown,bottom_right,en face,71.65,0,5,0,135.74
+2008,7,24,3,India,166150,skirts,152,brown,bottom_mid,profile,96.14,1,5,0,185.42
+2008,4,4,9,India,711600,sale,50,green,bottom_left,profile,21.68,0,1,1,46.29
+2008,5,25,7,Germany,189613,sale,177,blue,top_right,profile,133.54,1,1,0,312.75
+2008,4,21,5,India,437054,sale,179,pink,top_right,en face,122.5,1,1,1,347.14
+2008,7,25,7,India,938807,sale,96,green,top_left,en face,80.73,1,4,0,158.07
+2008,8,4,9,Germany,221826,skirts,105,white,bottom_right,en face,145.4,1,5,0,323.28
+2008,8,10,1,Netherlands,659723,sale,164,white,top_left,profile,68.49,0,3,1,107.68
+2008,6,5,7,Netherlands,982875,blouses,117,black,bottom_mid,en face,147.78,1,2,0,312.43
+2008,4,9,6,Germany,550348,sale,98,brown,bottom_mid,en face,103.51,1,4,0,92.17
+2008,4,24,9,France,310017,trousers,66,blue,top_mid,profile,98.85,1,3,0,117.7
+2008,6,3,1,India,234055,sale,79,blue,bottom_mid,en face,33.23,0,5,1,58.38
+2008,6,17,4,India,590457,skirts,162,red,top_mid,en face,133.47,1,1,0,327.94
+2008,6,3,9,France,776022,trousers,164,red,bottom_left,profile,69.85,0,5,0,154.58
+2008,7,16,4,Netherlands,909942,skirts,6,green,top_left,en face,32.71,0,2,0,62.23
+2008,4,4,3,United Kingdom,833547,skirts,39,blue,bottom_left,profile,11.77,0,4,0,23.0
+2008,7,18,9,United Kingdom,796358,trousers,170,green,bottom_mid,profile,88.37,1,4,0,143.53
+2008,6,17,2,United Kingdom,550062,skirts,115,pink,bottom_left,profile,83.84,1,2,0,200.73
+2008,4,7,4,Netherlands,194071,skirts,186,green,bottom_left,profile,110.71,1,3,1,247.85
+2008,7,24,6,Netherlands,893072,sale,125,red,bottom_left,profile,134.64,1,3,0,169.79
+2008,7,23,2,France,406691,blouses,12,brown,bottom_mid,en face,21.12,0,4,0,17.45
+2008,6,5,8,India,941052,skirts,131,green,bottom_right,en face,112.41,1,4,0,232.96
+2008,4,12,8,France,246389,skirts,18,beige,bottom_left,profile,36.24,0,1,1,107.03
+2008,6,17,1,France,739896,skirts,40,brown,top_mid,profile,130.14,1,3,0,165.11
+2008,4,23,3,Netherlands,369708,sale,21,blue,bottom_mid,en face,124.67,1,2,1,102.93
+2008,8,13,9,United Kingdom,782705,blouses,143,blue,bottom_left,profile,85.71,1,3,0,186.68
+2008,5,23,5,USA,738112,trousers,99,green,bottom_right,profile,109.43,1,1,1,85.82
+2008,5,25,6,India,354444,sale,26,brown,bottom_mid,profile,54.01,0,4,1,154.53
+2008,5,3,4,Netherlands,703561,sale,8,red,top_right,en face,75.96,0,4,0,185.38
+2008,6,9,2,United Kingdom,961291,blouses,100,red,bottom_right,en face,125.03,1,1,1,257.93
+2008,8,17,8,USA,311837,blouses,87,white,top_mid,profile,74.3,0,2,0,72.07
+2008,4,17,6,USA,210017,sale,42,blue,bottom_left,profile,60.09,0,4,1,172.13
+2008,7,20,5,Netherlands,223618,trousers,172,black,top_right,en face,79.19,0,5,0,169.01
+2008,4,16,9,Germany,559297,sale,14,white,top_right,en face,125.95,1,4,1,300.93
+2008,7,25,1,India,225341,blouses,78,red,bottom_mid,profile,56.93,0,5,1,207.86
+2008,4,22,5,USA,915862,trousers,2,brown,top_right,profile,34.33,0,1,1,31.07
+2008,8,13,6,Netherlands,830892,blouses,119,pink,top_mid,en face,109.68,1,1,1,248.36
+2008,7,27,5,Netherlands,652076,trousers,37,red,top_mid,en face,125.64,1,4,0,243.35
+2008,6,19,6,United Kingdom,850865,skirts,69,brown,top_left,en face,24.09,0,3,0,53.61
+2008,4,17,6,Germany,541759,blouses,166,white,top_mid,profile,43.58,0,5,0,37.41
+2008,4,4,7,India,955778,blouses,41,blue,bottom_right,en face,29.88,0,2,0,62.75
+2008,7,12,4,France,982554,sale,62,red,top_right,profile,58.71,0,4,1,141.38
+2008,6,9,8,United Kingdom,664262,blouses,60,green,top_mid,en face,73.05,0,2,0,94.46
+2008,6,19,7,USA,993741,blouses,125,brown,bottom_mid,en face,114.84,1,4,0,87.67
+2008,8,12,9,USA,640659,skirts,111,blue,top_left,en face,101.16,1,3,0,225.65
+2008,6,9,7,United Kingdom,931516,blouses,14,pink,top_right,en face,96.93,1,3,0,78.95
+2008,6,7,3,Netherlands,522845,skirts,217,pink,top_left,profile,59.33,0,3,0,66.42
+2008,6,28,3,USA,806544,skirts,84,black,top_right,profile,127.8,1,3,0,138.04
+2008,5,14,8,Germany,424060,skirts,130,brown,bottom_mid,en face,75.98,0,1,0,170.41
+2008,8,20,5,India,698260,skirts,70,white,top_left,profile,147.07,1,1,1,407.11
+2008,4,19,4,Germany,293259,trousers,145,black,bottom_left,en face,98.78,1,5,0,206.78
+2008,7,26,8,USA,375128,sale,123,black,bottom_right,en face,27.68,0,2,1,41.56
+2008,4,15,6,France,919471,trousers,89,beige,bottom_right,en face,104.66,1,4,1,274.69
+2008,8,16,2,India,709719,blouses,28,red,top_right,en face,55.51,0,4,0,91.23
+2008,7,21,4,India,970123,trousers,66,brown,bottom_left,profile,106.09,1,1,0,229.75
+2008,8,5,4,United Kingdom,945038,trousers,163,black,top_left,en face,19.75,0,4,0,45.67
+2008,6,3,6,United Kingdom,503832,blouses,5,beige,bottom_left,en face,34.48,0,1,0,18.08
+2008,7,12,6,France,989097,blouses,193,white,bottom_left,profile,129.8,1,5,1,359.81
+2008,6,25,1,Netherlands,729661,blouses,168,blue,top_left,en face,41.81,0,2,0,25.24
+2008,4,20,8,India,281144,trousers,204,green,bottom_mid,en face,127.19,1,5,0,203.21
+2008,4,27,6,France,911006,trousers,184,green,bottom_left,en face,49.1,0,3,0,52.8
+2008,7,21,3,United Kingdom,350195,blouses,164,brown,bottom_left,profile,100.0,1,3,1,167.03
+2008,7,4,9,United Kingdom,243748,sale,45,black,bottom_mid,en face,107.18,1,3,1,193.88
+2008,8,21,2,India,504032,sale,151,green,bottom_left,profile,81.77,1,5,1,213.74
+2008,8,23,8,Germany,132733,skirts,47,red,bottom_left,en face,52.74,0,4,0,61.61
+2008,6,16,3,USA,841040,blouses,31,green,bottom_left,en face,39.77,0,2,0,78.16
+2008,7,25,5,United Kingdom,626338,skirts,139,green,bottom_right,profile,14.65,0,3,0,19.18
+2008,4,7,6,Netherlands,209996,sale,10,green,top_mid,en face,52.55,0,3,0,33.46
